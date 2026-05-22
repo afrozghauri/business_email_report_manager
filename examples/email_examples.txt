@@ -1,0 +1,44 @@
+=== EMAIL WRITER EXAMPLE ===
+
+INPUT:
+Purpose: announce Q2 sales results
+Recipient: stakeholders
+Tone: formal
+Research Topic: tech market trends 2026
+
+OUTPUT:
+Subject: Announcement of Q2 Sales Results
+
+Dear Stakeholders,
+
+I hope this message finds you well. I am writing to announce our Q2 sales
+results, reflecting a period of robust performance despite challenges in the
+broader economic landscape.
+
+In Q2, we observed a significant uptick in technology sector earnings amid
+ongoing headwinds, including economic uncertainties and regulatory pressures,
+particularly within the EMEA region. Overall, our sales figures exceeded
+expectations, driven primarily by an increased focus on AI-driven solutions,
+aligning with the prevailing trends in the market that prioritize such
+innovations.
+
+Furthermore, as highlighted in Gartner's 2026 Top Strategic Technology
+Trends, our strategic emphasis on emerging technological priorities has
+positioned us to stay ahead of disruptions within the industry.
+
+Thank you for your continued support and dedication as we navigate this
+dynamic environment. We look forward to providing further updates and insights
+in the coming weeks.
+
+Best regards,
+[Your Name]
+[Your Title]
+[Company Name]
+
+===========================================
+FEATURE HIGHLIGHTS:
+- Used web_search tool to research real market trends
+- Incorporated live research findings naturally into email body
+- Matched formal tone for stakeholder recipient type
+- Proper subject line, greeting, body, and closing
+===========================================

@@ -1,0 +1,93 @@
+=== REPORT GENERATOR EXAMPLE ===
+
+INPUT:
+Report Type: sales
+Period: Q1 2026
+Data: {"Jan": 50000, "Feb": 65000, "Mar": 70000}
+
+OUTPUT:
+============================================
+Q1 2026 Sales Performance Report
+============================================
+Generated: May 22, 2026
+Period: Q1 2026
+
+EXECUTIVE SUMMARY
+In Q1 2026, we observed a notable increase in sales performance across the
+first three months of the year, with total sales reaching $185,000. The
+quarter saw strong growth, particularly in March, indicating positive momentum
+for the upcoming months.
+
+KEY METRICS
+- Total Sales: $185,000
+- Average Monthly Sales: $61,667
+- Maximum Monthly Sales: $70,000 (March)
+- Minimum Monthly Sales: $50,000 (January)
+- Growth Rate (from January to March): 40%
+
+ANALYSIS
+The data indicates a steady upward trend in sales throughout Q1 2026. January
+started with sales of $50,000, which increased by 30% to $65,000 in February,
+followed by a further increase of approximately 23% to reach $70,000 in March.
+
+RECOMMENDATIONS
+1. Analyze marketing strategies implemented in February and March to identify
+   successful tactics that can be replicated in future months.
+2. Focus on increasing customer retention initiatives in months that show
+   lower sales performance, particularly in January.
+3. Establish more targeted promotions or campaigns during slower months to
+   drive up sales and maintain momentum throughout the quarter.
+4. Utilize customer feedback from Q1 to refine product offerings and improve
+   customer experience.
+
+============================================
+END OF REPORT
+============================================
+
+===========================================
+FEATURE HIGHLIGHTS:
+- Used analyze_data tool to calculate all metrics automatically
+- Used format_report tool to generate proper report structure
+- Data-driven insights with specific percentage changes between months
+- 4 actionable recommendations based on the data
+===========================================
+
+
+=== DATA ANALYZER EXAMPLE ===
+
+INPUT:
+Query: What is the average monthly revenue and growth rate?
+Data: [50000, 55000, 60000, 65000, 70000, 75000]
+
+OUTPUT:
+ANALYSIS RESULTS
+==================
+The average monthly revenue is $62,500, and the growth rate for the
+period is 50%.
+
+KEY METRICS
+- Average Revenue: $62,500
+- Total Revenue: $375,000
+- Growth Rate: 50%
+
+TREND ANALYSIS
+The data shows a consistent increase in revenue over the six-month period,
+indicating a strong upward trend in performance.
+
+INTERPRETATION
+The average monthly revenue of $62,500 reflects a healthy sales performance,
+while a 50% growth rate indicates that sales have significantly increased
+over the evaluated period.
+
+RECOMMENDATION
+To capitalize on this growth, consider investing in marketing strategies
+that will further increase visibility and attract more customers.
+==================
+
+===========================================
+FEATURE HIGHLIGHTS:
+- Directly answered the specific query asked
+- Used analyze_data tool for accurate metric calculation
+- Identified trend direction clearly
+- Plain language interpretation of what numbers mean for the business
+===========================================

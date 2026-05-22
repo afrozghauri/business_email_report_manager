@@ -1,0 +1,90 @@
+=== MEETING SUMMARIZER EXAMPLE ===
+
+INPUT:
+Date: May 22, 2026
+Attendees: Ahsan, Sarah, John
+Notes:
+Ahsan talked about the market trends while Sarah took the meeting notes.
+John presented the company's progress through quarter 3.
+END
+
+OUTPUT:
+===========================================
+MEETING SUMMARY
+===========================================
+Date: May 22, 2026
+Attendees: Ahsan, Sarah, John
+
+SUMMARY
+The meeting focused on discussing market trends and reviewing the company's
+progress for quarter 3. Ahsan provided insights into current market
+conditions, while John presented the company's performance.
+
+KEY DISCUSSION POINTS
+- Ahsan discussed market trends.
+- John presented the company's progress for quarter 3.
+
+DECISIONS MADE
+1. No specific decisions were recorded.
+
+ACTION ITEMS
+- Sarah: Document meeting notes.
+
+NEXT MEETING: Not scheduled
+===========================================
+
+===========================================
+FEATURE HIGHLIGHTS:
+- Extracted only what was actually in the notes — no invented details
+- Correctly identified Sarah as note-taker and assigned action item
+- Honestly reported no decisions and no next meeting when not mentioned
+- Clean structured format from messy unstructured input
+===========================================
+
+
+=== CLIENT COMMUNICATION EXAMPLE ===
+
+INPUT:
+Type: project proposal
+Client: ABC Technologies
+Context: Website redesign project, 3 month timeline, budget $50K
+Tone: professional
+
+OUTPUT:
+Dear ABC Technologies Team,
+
+I hope this message finds you well. I am excited to present a project
+proposal for the website redesign project that aims to enhance your online
+presence and drive business growth.
+
+Based on my research into current industry best practices for website
+redesigns, it is evident that a successful project involves more than just
+a visual refresh. Modern redesigns should prioritize user experience,
+website performance, SEO optimization, and accessibility. These factors
+not only improve user engagement but also significantly impact conversion
+rates and overall business performance.
+
+Considering the scope and complexity of your project, we are proposing a
+budget of $50,000, which aligns with market rates for comprehensive
+redesigns. According to current industry insights, such projects can fall
+between $5,000 and $80,000. Our timeline for completion is set at three
+months, ensuring thorough planning, execution, and testing.
+
+I would love to discuss this proposal further and dive deeper into how we
+can tailor the redesign to meet your specific needs and goals. Please let
+me know a convenient time for us to connect.
+
+Best regards,
+[Your Name]
+[Your Title]
+[Company Name]
+[Contact Information]
+
+===========================================
+FEATURE HIGHLIGHTS:
+- Used web_search tool to research real market rates and best practices
+- Incorporated live research data ($5,000 to $80,000 industry range)
+- Used client name naturally throughout
+- Clear call to action at the end
+- Professional tone maintained throughout
+===========================================
